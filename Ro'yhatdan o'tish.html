@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <a href="./Ro'yhatdan o'tish.html">asosiy mazmunga o'tiosh</a>
+    <p><b>IT Academy </b>· HTML imtihoni uchun namuna</p>
+    <a href="./INDEX.HTML">Bosh Sahifa</a>
+    <a href="./kurslar.html">Kurslar</a>
+    <a href="./Ro'yhatdan o'tish.html">Ro'yhatdan o'tish</a>
+    <a href="./Aloqa.html">Aloqa</a>
+    <hr>
+    <h1>Ro'yxatdan o'tish</h1>
+    <p>Formani sinash uchun o'ylab topilgan ma'lumotlardan foydalaning. Natija brauzerda ko'rsatiladi. * bilan belgilangan maydonlar majburiy.</p>
+    <form>
+        <fieldset>
+            <legend>Shaxsiy ma'lumotlar</legend>
+            <label for="name">Ismingiz *</label><br>
+            <input type="text" name="ism" id="name" placeholder="Masalan,Ali" required><br>
+            <label for="Q">Familiyangiz *</label><br>
+            <input type="text" name="Familiyangiz" id="Q" placeholder="Masalan,Karimov" required><br>
+            <label for="sana">Tug'ilgan sanangiz</label><br>
+            <input type="date" name="#" id="sana" required><br>
+            <label for="#">Yoshingiz</label><br>
+            <input type="number" name="yosh" id="#" min="10" max="65" placeholder="18" required><br>
+            <fieldset>
+                <legend>Jinsingiz</legend>
+                <input type="radio" name="m" id="!">
+                <label for="!">Erkak</label><br>
+                <input type="radio" name="m" id="@">
+                <label for="@">Ayol</label>
+            </fieldset>
+        </fieldset>
+        <fieldset>
+            <legend>Aloqa ma'lumotlari</legend>
+            <label for="ma">Telefon raqami *</label><br>
+            <input type="tel" name="Telefon" id="ma" placeholder="+998 90 123 45 67" required><br>
+            <p>Masalan, +998 90 123 45 67 yoki +998901234567.</p><br>
+            <label for="Q">Elektron pochta *</label><br>
+            <input type="email" name="Q" id="Q" placeholder="ali@example.com" required><br>
+            <label for="a">Sinov paroli (kamida 8 belgi) *</label><br>
+            <input type="password" name="belgi" id="a" placeholder="kamida 8 belgi" required><br>
+            <label for="sayt">Telegram yoki portfolio havolasi</label><br>
+            <input type="url" name="sayt" id="sayt" placeholder="https://example.com" required><br>
+            <label for="fayl">Profil rasmi</label><br>
+            <input type="file" name="fayl" id="fayl">
+        </fieldset>
+    <form>
+    <fieldset>
+      <legend>Ta'lim ma'lumotlari*</legend>
+
+      <label for="kurs">Kursni tanlang</label><br>
+      <select id="kurs" name="kurs" required>
+        <option value="" disabled selected>Tanlang...</option>
+        <optgroup label="Kursni tanlang">
+          <option value="it">IT frontend Development</option>
+          <option value="python">Python Programming</option>
+          <option value="graphic-design">Graphic Design</option>
+        </optgroup>
+        <optgroup label="Tillar">
+          <option value="ingliz">Ingliz tili</option>
+          <option value="rus">Rus tili</option>
+        </optgroup>
+      </select>
+
+      <fieldset>
+        <legend>Ta'lim shakli</legend>
+        <input type="radio" name="shakl" id="oflayn" value="oflayn">
+        <label for="oflayn">Oflayn</label>
+
+        <input type="radio" name="shakl" id="onlayn" value="onlayn">
+        <label for="onlayn">Onlayn</label>
+      </fieldset>
+    </fieldset>
+
+    <fieldset>
+      <legend>Dars vaqti*</legend>
+      <input type="radio" name="vaqt" id="vaqt-1" value="09:00-11:00" required>
+      <label for="vaqt-1">09:00-11:00</label><br>
+
+      <input type="radio" name="vaqt" id="vaqt-2" value="14:00-16:00">
+      <label for="vaqt-2">14:00-16:00</label><br>
+
+      <input type="radio" name="vaqt" id="vaqt-3" value="17:00-19:00">
+      <label for="vaqt-3">17:00-19:00</label><br>
+    </fieldset>
+    <fieldset>
+         <legend>Qaysi texnologiyalarni bilasiz?</legend>
+      <input type="checkbox" name="texnologiya" id="tech-html" value="html">
+      <label for="tech-html">HTML</label><br>
+
+      <input type="checkbox" name="texnologiya" id="tech-css" value="css">
+      <label for="tech-css">CSS</label><br>
+
+      <input type="checkbox" name="texnologiya" id="tech-js" value="javascript">
+      <label for="tech-js">JavaScript</label><br>
+
+      <input type="checkbox" name="texnologiya" id="tech-py" value="python">
+      <label for="tech-py">Python</label><br>
+     <label for="text">Nima uchun ushbu kursni tanladingiz?</label><br>
+     <textarea name="text" id="text" placeholder="fikringizni shu yerga yozing"></textarea><br>
+     <input type="checkbox" name="name" id="r">
+     <label for="r"> Namuna qoidalariga roziman. *</label>
+     <p>Namuna qoidasi — forma uchun faqat sinov ma'lumotlarini ishlating.  </p>
+    </fieldset><br>
+    <button type="submit">Ro'yxatdan o'tishni sinash</button><br>
+  </form><br>
+    </form>
+      <form>
+        <fieldset><p>Forma tekshiruvi natijasi shu yerda ko'rinadi.</p></fieldset>
+      </form>
+      <h1>Kurs tanlashda yordam</h1>
+      <p>Avval <a href="./kurslar.html"> dars jadvalini ko'rib chiqing</a> yoki <a href="./Aloqa.html">aloqa sahifasini oching</a>.</p>
+      <hr>
+      <p>© 2026 IT Academy · Namuna muallifi — IT Academy o'quv loyihasi</p>
+<a href="./Aloqa.html">Aloqa ma'lumotlari</a>
+<br>
+<a href="./INDEX.HTML">Sahifa boshiga qaytish</a>
+  </body>
+</html>
